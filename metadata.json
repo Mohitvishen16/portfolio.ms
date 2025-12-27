@@ -1,0 +1,9 @@
+
+{
+  "name": "Mohit Singh - Portfolio",
+  "description": "Professional portfolio of Mohit Singh, a full stack developer and computer science student, featuring an AI assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
